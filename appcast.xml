@@ -4,26 +4,29 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>UsageMonitor</title>
         <item>
-            <title>0.1.2</title>
-            <pubDate>Mon, 05 Oct 2026 14:03:58 +0300</pubDate>
-            <sparkle:version>102</sparkle:version>
-            <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+            <title>0.1.3</title>
+            <pubDate>Sat, 28 Nov 2026 22:02:54 +0200</pubDate>
+            <sparkle:version>103</sparkle:version>
+            <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# UsageMonitor 0.1.2
+            <description sparkle:format="markdown"><![CDATA[# UsageMonitor 0.1.3
 
-- Antigravity: the quota now stays current while Antigravity is closed.
-  UsageMonitor starts Antigravity's own language server in the background,
-  with no window, and reads the quota from it. It uses the sign-in Antigravity
-  already has, and stops when Antigravity opens, when UsageMonitor quits, or
-  after 20 minutes without a reading. Antigravity has to be installed and
-  signed in once. PRIVACY.md describes what this server sends to Google and
-  where it keeps its state.
+- Cost estimate: prices GPT-6.2 Sol, GPT-6.2 Astra and Claude Haiku 5.5,
+  which were listed as unpriced before.
+- Cost estimate: Claude Sonnet 5.5 cache reads are now priced at $0.10 per
+  million tokens, the published rate. They were counted at $0.20, which
+  overstated Sonnet 5.5 spend.
+- Cost estimate: long prompts are priced at the higher published rate.
+  Claude Haiku 5.5 charges more once a prompt is over 100K tokens, and newer
+  GPT models charge more once a request's input is over 272K tokens. Each
+  request is now priced on its own, so long Codex sessions no longer come out
+  low.
 ]]></description>
-            <enclosure url="https://github.com/jYannni/UsageMonitor-releases/releases/download/v0.1.2/UsageMonitor-0.1.2-arm64.dmg" length="2960403" type="application/octet-stream" sparkle:edSignature="zsJrHOqvi4eTl0MhWbau5DUc+RFTmUY+MPQyVjWfW5NSwc4SNJcpjqxHikKn52CgqARYn34TY9j+MAAkqjDeBg=="></enclosure>
+            <enclosure url="https://github.com/jYannni/UsageMonitor-releases/releases/download/v0.1.3/UsageMonitor-0.1.3-arm64.dmg" length="2966926" type="application/octet-stream" sparkle:edSignature="SC8KlCLkKrUXyzNij0iG+0jVNBTCNd9pzFhkkkszz/lUC4+8gdmBxJtM+XNUCTLvhBpTD64EUB3u92wEmk3PAA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 8V/vWm8+CyvPM+REmB5MEOmCC4MpslxZj2Z5OYIeMQGsu1oHPqXzfh++tY9h1bZhGg7EtZ5Wl9B3PQ68Eq89CA==
-length: 1729
+edSignature: 9WAJpbuoS3U3ky92H5YGdxyrHr9ZtH+N4D1oTMjIrRBrZPXCRV5H7RFdXlBIv4JfZ9tp27shs2ktoHgfVknGAw==
+length: 1846
 -->
