@@ -4,22 +4,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>UsageMonitor</title>
         <item>
-            <title>0.1.5</title>
-            <pubDate>Sun, 13 Dec 2026 12:47:05 +0200</pubDate>
-            <sparkle:version>105</sparkle:version>
-            <sparkle:shortVersionString>0.1.5</sparkle:shortVersionString>
+            <title>0.1.6</title>
+            <pubDate>Sun, 13 Dec 2026 13:14:43 +0200</pubDate>
+            <sparkle:version>106</sparkle:version>
+            <sparkle:shortVersionString>0.1.6</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# UsageMonitor 0.1.5
+            <description sparkle:format="markdown"><![CDATA[# UsageMonitor 0.1.6
 
-- Cost estimate: prices GPT-6.3 Astra, which was listed as unpriced before.
-  It uses the same published rates as GPT-6.2 Astra, including the higher
-  rate for requests over 272K input tokens.
+- Cost estimate: models from other vendors that Codex reached through a
+  router, such as Ollama Cloud's `glm-5.3-flash:cloud`, are no longer
+  counted as unpriced OpenAI models. OpenAI never billed them.
+- Cost estimate: the "unpriced models excluded" count now covers only the
+  selected window, not all time.
 ]]></description>
-            <enclosure url="https://github.com/jYannni/UsageMonitor-releases/releases/download/v0.1.5/UsageMonitor-0.1.5-arm64.dmg" length="3178440" type="application/octet-stream" sparkle:edSignature="DBgP50rzhyUozrNzAdxR0znWBC8JLqvW5C3Y3Ylntmet796C1Y6Y8Gwr0z2nXLwviAlJa8gAWi7yr/0G5+mmBA=="></enclosure>
+            <enclosure url="https://github.com/jYannni/UsageMonitor-releases/releases/download/v0.1.6/UsageMonitor-0.1.6-arm64.dmg" length="3178815" type="application/octet-stream" sparkle:edSignature="zyjM6H59bE/KtfN014iTpW+BSIWxKgVau2MEilEfPxjWElXn7cJj0Se4uzhoSDsm/0ZurU0A/o2nU9rh5tuIDw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: CswOS0auFjXpTb0jmBCBfmtSBL916fI//arLEE8ec5FtgfNx3bs/1WXSYCPHoYFuxSU/0xhwDYB/sbUJFCi3Cg==
-length: 1442
+edSignature: lDZeVdrTSpn3MaJ9PTatJa5InyDhc365ybTA947x/fHYXwhf8HiJCBhrzmA+c2vmDiK9iyLuv/0O2xhCMYeEAA==
+length: 1560
 -->
