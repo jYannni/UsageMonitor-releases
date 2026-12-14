@@ -4,24 +4,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>UsageMonitor</title>
         <item>
-            <title>0.1.6</title>
-            <pubDate>Sun, 13 Dec 2026 13:14:43 +0200</pubDate>
-            <sparkle:version>106</sparkle:version>
-            <sparkle:shortVersionString>0.1.6</sparkle:shortVersionString>
+            <title>0.1.7</title>
+            <pubDate>Mon, 14 Dec 2026 11:31:27 +0200</pubDate>
+            <sparkle:version>107</sparkle:version>
+            <sparkle:shortVersionString>0.1.7</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# UsageMonitor 0.1.6
+            <description sparkle:format="markdown"><![CDATA[# UsageMonitor 0.1.7
 
-- Cost estimate: models from other vendors that Codex reached through a
-  router, such as Ollama Cloud's `glm-5.3-flash:cloud`, are no longer
-  counted as unpriced OpenAI models. OpenAI never billed them.
-- Cost estimate: the "unpriced models excluded" count now covers only the
-  selected window, not all time.
+- Claude: the app now keeps your Claude login renewed, so the Claude row
+  no longer asks you to sign in again several times a day. About ten
+  minutes before the login runs out, it runs Claude Code's `claude`
+  command once with a one-word Haiku prompt, which renews the login
+  without opening a browser. Each renewal counts a little toward your
+  Claude usage, about three times a day. It needs Claude Code installed
+  as the `claude` command. Turn it off in Settings with "Keep the Claude
+  login renewed".
+- Cost estimate: prices updated to 13 December 2026. Adds Claude
+  Fable 5.2, Mythos 5.2 and Mythos 5, the older Opus 4.x and Sonnet 4.x
+  models, gpt-6.1-terra, gpt-6-cyber and the gpt-5.1/5.2 Codex models.
+  gpt-5.6-sol now uses OpenAI's current rate.
 ]]></description>
-            <enclosure url="https://github.com/jYannni/UsageMonitor-releases/releases/download/v0.1.6/UsageMonitor-0.1.6-arm64.dmg" length="3178815" type="application/octet-stream" sparkle:edSignature="zyjM6H59bE/KtfN014iTpW+BSIWxKgVau2MEilEfPxjWElXn7cJj0Se4uzhoSDsm/0ZurU0A/o2nU9rh5tuIDw=="></enclosure>
+            <enclosure url="https://github.com/jYannni/UsageMonitor-releases/releases/download/v0.1.7/UsageMonitor-0.1.7-arm64.dmg" length="3195099" type="application/octet-stream" sparkle:edSignature="FEasUEEFugP57r+zl5+RoRhhqbGJzncBogEZPmer7bMpxNVGJgAA5bK3yezLJkeMys9pUAwUZKBYKYMuskg2Aw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: lDZeVdrTSpn3MaJ9PTatJa5InyDhc365ybTA947x/fHYXwhf8HiJCBhrzmA+c2vmDiK9iyLuv/0O2xhCMYeEAA==
-length: 1560
+edSignature: 4894sEpq9NCm2aNadnelzCHSZU5Yg2VxMeZPiDcleDgi3X2ltkqBZiNk9EkhTKcGciqCAKUOLNVyqot4JzutAQ==
+length: 2013
 -->
