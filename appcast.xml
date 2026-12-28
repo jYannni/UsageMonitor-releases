@@ -4,31 +4,28 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>UsageMonitor</title>
         <item>
-            <title>0.1.7</title>
-            <pubDate>Mon, 14 Dec 2026 11:31:27 +0200</pubDate>
-            <sparkle:version>107</sparkle:version>
-            <sparkle:shortVersionString>0.1.7</sparkle:shortVersionString>
+            <title>0.1.8</title>
+            <pubDate>Mon, 28 Dec 2026 09:43:38 +0200</pubDate>
+            <sparkle:version>108</sparkle:version>
+            <sparkle:shortVersionString>0.1.8</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# UsageMonitor 0.1.7
+            <description sparkle:format="markdown"><![CDATA[# UsageMonitor 0.1.8
 
-- Claude: the app now keeps your Claude login renewed, so the Claude row
-  no longer asks you to sign in again several times a day. About ten
-  minutes before the login runs out, it runs Claude Code's `claude`
-  command once with a one-word Haiku prompt, which renews the login
-  without opening a browser. Each renewal counts a little toward your
-  Claude usage, about three times a day. It needs Claude Code installed
-  as the `claude` command. Turn it off in Settings with "Keep the Claude
-  login renewed".
-- Cost estimate: prices updated to 13 December 2026. Adds Claude
-  Fable 5.2, Mythos 5.2 and Mythos 5, the older Opus 4.x and Sonnet 4.x
-  models, gpt-6.1-terra, gpt-6-cyber and the gpt-5.1/5.2 Codex models.
-  gpt-5.6-sol now uses OpenAI's current rate.
+- Cost estimate: prices for new models can now arrive without an app update.
+  Turn on "Download price updates daily" under Settings → General; it is off
+  by default and needs cost estimates on. About once a day the app fetches one
+  signed price list from UsageMonitor's GitHub site. The request says nothing
+  about your usage, and a list that fails its signature or checks is ignored.
+  New prices also apply to past usage.
+- Cost estimate: prices updated to 27 December 2026. Adds Claude Opus 5.6,
+  Claude Sonnet 5.6 and gpt-6.2-cyber.
+- Cost estimate: the card now names models it could not price, up to two.
 ]]></description>
-            <enclosure url="https://github.com/jYannni/UsageMonitor-releases/releases/download/v0.1.7/UsageMonitor-0.1.7-arm64.dmg" length="3195099" type="application/octet-stream" sparkle:edSignature="FEasUEEFugP57r+zl5+RoRhhqbGJzncBogEZPmer7bMpxNVGJgAA5bK3yezLJkeMys9pUAwUZKBYKYMuskg2Aw=="></enclosure>
+            <enclosure url="https://github.com/jYannni/UsageMonitor-releases/releases/download/v0.1.8/UsageMonitor-0.1.8-arm64.dmg" length="3264602" type="application/octet-stream" sparkle:edSignature="rVwCCPtQv0kHrXOG8aY2xE9EXFfmc47cnUL5KtdAwSJFl3j9QB7xaH0t1GIHyB34xCGK9OEI5lVH9rifKmynCA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 4894sEpq9NCm2aNadnelzCHSZU5Yg2VxMeZPiDcleDgi3X2ltkqBZiNk9EkhTKcGciqCAKUOLNVyqot4JzutAQ==
-length: 2013
+edSignature: Sfr2eAXMWw8AhYrkMAFim55G0aaBKslEv4SpciQXgzFfxmJZ1Csf4f2hCp0YmpddnU6W2evzxj6jK2dd42hEAQ==
+length: 1866
 -->
